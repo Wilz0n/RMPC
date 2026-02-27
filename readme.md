@@ -1,3 +1,6 @@
+# Configuracion DEV
+> En este caso la configuracion DEV sera para hacer pruebas dentro del theme oh funciones extras agregadas dentro de rmpc
+
 # Pasos de configuracion para el RMPC y MPD:
 
 ### LINK documentacion:
@@ -107,5 +110,3 @@ mkdir -p ~/.config/rmpc/themes
 ## Datos Importantes:
 
 >Mencionar que en este caso para poder escuchar la musica sin problemas es preferible tenerlo dentro de la misma carpeta de "Musica" ya que es la carpeta predeterminada dond ebuscara la musica el "rmpc"
-
-
