@@ -1,0 +1,25 @@
+#![enable(implicit_some)]
+(
+    // Colores base (puedes cambiarlos luego)
+    album_art_placeholder: Some(" "),
+    
+    // ESTA ES LA PARTE QUE SOLUCIONA LOS ICONOS
+    symbols: (
+        song: " ",       // Icono de nota musical
+        dir: " ",        // Icono de carpeta
+        marker: "󰄾 ",     // Indicador de canción seleccionada
+        ellipsis: "…",
+        v_line: "│",
+        h_line: "─",
+    ),
+
+    // Bordes redondeados como en tu imagen
+    border_symbols: (
+        top_left: "╭",
+        top_right: "╮",
+        bottom_left: "╰",
+        bottom_right: "╯",
+        horizontal: "─",
+        vertical: "│",
+    ),
+)
